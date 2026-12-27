@@ -1,6 +1,6 @@
 
 //commons
-export { Commons } from "./commons.js";
+export { COMMONS_Ewilib, Commons } from "./commons.js";
 
 
 //wrappers

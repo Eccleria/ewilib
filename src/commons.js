@@ -1,7 +1,13 @@
 
 import { readFileSync } from "fs";
+import path from "path";
 
-const commons = JSON.parse(readFileSync("static/commons.json"));
+const specificPath = path.join(
+    path.resolve(path.dirname("")),
+    "static",
+    "specific.json"
+  );
+const commons = JSON.parse(readFileSync(specificPath));
 
 /**
  * Class giving access to commons.json data for all bot files
@@ -74,4 +80,4 @@ export class Commons {
 }
 
 //Unique instance of Commons class, used in all files
-export const COMMONS = new Commons(commons.test, commons.prod, commons.shared);
+export const COMMONS_Ewilib = new Commons(commons.test, commons.prod, commons.shared);
