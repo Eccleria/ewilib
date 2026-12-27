@@ -1,7 +1,5 @@
-
 //commons
 export { COMMONS_Ewilib, Commons } from "./commons.js";
-
 
 //wrappers
 export {
@@ -10,9 +8,9 @@ export {
   fetchGuild,
   fetchMember,
   fetchMessage,
-  fetchRole, 
-  fetchThread, 
-  fetchUser, 
+  fetchRole,
+  fetchThread,
+  fetchUser,
   interactionReply,
-  messageReply
-} from "./wrappers.js"
+  messageReply,
+} from "./wrappers.js";

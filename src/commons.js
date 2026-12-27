@@ -1,12 +1,11 @@
-
 import { readFileSync } from "fs";
 import path from "path";
 
 const specificPath = path.join(
-    path.resolve(path.dirname("")),
-    "static",
-    "specific.json"
-  );
+  path.resolve(path.dirname("")),
+  "static",
+  "specific.json",
+);
 const commons = JSON.parse(readFileSync(specificPath));
 
 /**
@@ -55,7 +54,7 @@ export class Commons {
 
   /**
    * get the color used as KO status
-   * @returns {Number} 
+   * @returns {Number}
    */
   getKO() {
     return this._KO;
@@ -69,7 +68,7 @@ export class Commons {
   fetchFromGuildId(guildId) {
     return this.getList().find((obj) => guildId === obj.guildId);
   }
-  
+
   /**
    * get both test & prod values in a list
    * @returns {object} Both test, prod object in a list
@@ -80,4 +79,8 @@ export class Commons {
 }
 
 //Unique instance of Commons class, used in all files
-export const COMMONS_Ewilib = new Commons(commons.test, commons.prod, commons.shared);
+export const COMMONS_Ewilib = new Commons(
+  commons.test,
+  commons.prod,
+  commons.shared,
+);
