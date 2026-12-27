@@ -6,6 +6,8 @@
     "charteChannelId": "935180557770448956",
     "presentationChannelId": "988100769356079114",
     "roleChannelId": "967059786644488192",
+    "spamChannelId": "981478339439104090",
+    "spamThreadId": "1436743845646827520",
 
     "roleMessageId": "973889029969936406",
 
@@ -24,7 +26,9 @@
     "charteChannelId": "817066925976191037",
     "presentationChannelId": "816966112968179712",
     "roleChannelId": "974735995872350208",
-
+    "spamChannelId": "959168176908804106",
+    "spamThreadId": "1436742270878748702",
+    
     "alavirienRoleId": "826743423612092436",
     "sentinelleRoleId": "816975096518279188",
 
