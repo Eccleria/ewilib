@@ -1,12 +1,13 @@
 {
   "name": "ewilib",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Ewibot related library, containing commons functions for Discord bots",
   "author": {
     "name": "Eccleria"
   },
   "license": "MIT",
   "private": true,
+  "type": "module",
   "main": "src/index.js",
   "dependencies": {
     "discord-api-types": "^0.38.37"
